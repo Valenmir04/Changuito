@@ -1,57 +1,48 @@
 Supermercado,Medio de pago,Descuento %,Tope $,Compra mínima $,Días,Vigente hasta,Condiciones,Fuente
-Coto,Banco Ciudad,25,30000,,Lunes,30/11/2026,"Crédito Ciudad pagando con MODO desde la app Ciudad. Solo sucursales, productos sin oferta. Aplican exclusiones",https://www.convi.ar/promos-bancarias/coto
-Coto,MODO,25,,,Martes,30/11/2026,"Solo sucursales, productos sin oferta. Pagás con QR desde MODO o la app de tu banco. Tope por banco y por mes",https://www.cuidaelmango.com/promociones/coto
-Coto,Comafi,35,,,Martes,30/11/2026,"Débito o crédito Visa Comafi pagando con MODO desde la app Comafi. Solo sucursales",https://www.convi.ar/promos-bancarias/coto
-Coto,Supervielle,30,,,Martes,30/11/2026,"Pagando con MODO desde la app Supervielle, solo sucursales. No se suma al 25% de MODO",https://www.convi.ar/promos-bancarias/coto
-Coto,Banco Columbia,30,,,"Martes, Jueves",30/11/2026,"Martes: con MODO desde la app Columbia, solo sucursales. Jueves: crédito Visa o Mastercard",https://www.convi.ar/promos-bancarias/coto
-Coto,Credicoop,30,,,Martes,30/11/2026,Con Cabal o Visa desde Banca Credicoop con MODO. Solo sucursales,https://www.convi.ar/promos-bancarias/coto
-Coto,Naranja X,20,3000,,Martes,30/11/2026,"Plan Inicial (el básico), tope por semana. Hasta 30% (tope $12.000) con los planes pagos",https://www.cuidaelmango.com/promociones/coto
-Coto,Santander,30,,,Jueves,30/11/2026,"Pagando sin contacto (NFC) con Visa débito desde el celular. Solo sucursales, muchas exclusiones",https://www.cuidaelmango.com/promociones/coto
-Coto,Cuenta DNI,30,,,Jueves,30/11/2026,"Pagando sin contacto (NFC) con Visa débito desde el celular. Solo sucursales, muchas exclusiones",https://www.cuidaelmango.com/promociones/coto
-Coto,Brubank,30,,,Jueves,30/11/2026,"Débito Visa Brubank con Apple Pay o Google Pay (no vale QR). Solo sucursales. Excluye carnes, pollo, gaseosas, harina, azúcar, aceite y vinos",https://help.brubank.com/es/articles/13977196-30-de-descuento-los-jueves-en-supermercados-coto
-Coto,Naranja X,30,,,Jueves,26/11/2026,"Débito Naranja X sin contacto (NFC) desde el celular. Solo sucursales, hasta agotar fondos",https://www.cuidaelmango.com/promociones/coto
-Coto,ICBC,20,,,Jueves,30/11/2026,Con débito Visa ICBC. Solo sucursales. Aplican exclusiones,https://www.convi.ar/promos-bancarias/coto
-Coto,Mercado Pago,25,,,Viernes,30/11/2026,"Solo sucursales, con cualquier medio de la app. Aplican exclusiones",https://www.convi.ar/promos-bancarias/viernes
-Coto,Naranja X,25,30000,,"Viernes, Sábado, Domingo",29/11/2026,"Solo del 27 al 29/11, con crédito Naranja X (Plan Z). Reintegro en el resumen. Locales adheridos",https://www.cuidaelmango.com/promociones/coto
+Coto,Banco Ciudad,25,30000,,Lunes,31/12/2026,"Pagando con MODO desde la app Ciudad. Solo sucursales. Tope por compra",https://www.convi.ar/promos-bancarias/lunes
+Coto,Comafi,35,,,Martes,31/12/2026,"Pagando con MODO desde la app Comafi. Solo sucursales",https://www.convi.ar/promos-bancarias/martes
+Coto,Credicoop,30,,,Martes,31/12/2026,"Con Cabal pagando con MODO desde Banca Credicoop. Solo sucursales",https://www.convi.ar/promos-bancarias/martes
+Coto,Naranja X,20,3000,,Martes,31/12/2026,"Plan Inicial (el básico), tope por semana. Hasta 30% (tope $12.000) con los planes pagos",https://www.convi.ar/promos-bancarias/martes
+Coto,Banco Columbia,30,,,"Martes, Jueves",31/12/2026,"Martes: con MODO desde la app Columbia, solo sucursales. Jueves: crédito Visa o Mastercard",https://www.convi.ar/promos-bancarias/jueves
+Coto,ICBC,20,,,Jueves,31/12/2026,Con débito Visa ICBC. Solo sucursales,https://www.convi.ar/promos-bancarias/jueves
+Coto,Cuenta DNI,20,,,Jueves,31/12/2026,"Con débito Visa de Banco Provincia pagando sin contacto (NFC) desde la app",https://calcularsueldo.com.ar/?p=16751
+Coto,Mercado Pago,25,,,Viernes,31/12/2026,"Solo sucursales, con cualquier medio de la app. Aplican exclusiones",https://www.convi.ar/promos-bancarias/viernes
 Coto,Naranja X,25,8000,,"Viernes, Sábado",26/12/2026,Con crédito Naranja X. Tope por compra. Reintegro en el resumen. Locales adheridos,https://www.cuidaelmango.com/promociones/coto
-Coto,Mercado Pago,20,,,"Sábado, Domingo",30/11/2026,Solo sucursales. Aplican exclusiones,https://www.convi.ar/promos-bancarias/coto
-Día,Cuenta DNI,20,,,Lunes,31/12/2026,Con crédito Visa de Banco Provincia por NFC (celular). Pagando con saldo de la app: 10%,https://www.cuidaelmango.com/promociones/dia
-Día,Banco Columbia,20,10000,,"Lunes, Viernes",31/03/2027,"Crédito Visa o Mastercard en un pago, solo sucursales. Ojo: otra fuente dice que es solo para quienes cobran en Columbia",https://www.cuidaelmango.com/promociones/dia
-Día,Banco del Sol,25,10000,,Martes,30/11/2026,"Con débito Visa Banco del Sol, registrándote en la app. Tope por mes",https://www.cuidaelmango.com/promociones/dia
-Día,Naranja X,20,3000,,Martes,30/11/2026,"Plan Inicial (el básico), tope por semana. Hasta 30% (tope $12.000) con los planes pagos",https://www.cuidaelmango.com/promociones/dia
-Día,Mercado Pago,10,,,Miércoles,30/11/2026,Pagando con dinero en cuenta. Online y sucursal,https://calcularsueldo.com.ar/finanzas/16411/promos-dia-noviembre-2026.html
-Día,Personal Pay,15,,20000,Jueves,30/11/2026,Con la prepaga Visa de Personal Pay (QR o NFC). Una compra por jueves,https://www.cuidaelmango.com/promociones/dia
-Día,MODO,20,20000,35000,"Viernes, Sábado",30/11/2026,Online y sucursal. Pagás con QR desde MODO o la app de tu banco. Tope por banco y por mes,https://www.convi.ar/promos-bancarias/viernes
-Día,Banco Nación,10,7500,35000,"Viernes, Sábado",31/12/2026,Pagando con BNA+ MODO. Se suma al 20% de MODO,https://calcularsueldo.com.ar/finanzas/16411/promos-dia-noviembre-2026.html
-Carrefour,Tarjeta Carrefour,20,,,Martes,30/11/2026,"Crédito Tarjeta Carrefour, no vale en Maxi. Excluye electro, carnicería, huevos y otros rubros",https://carrefourbanco.com.ar/promociones-carrefour/
-Carrefour,Cuenta DNI,10,,20000,Miércoles,30/11/2026,Solo sucursales. Otra fuente dice que no tiene mínimo. Excluye algunos rubros,https://www.convi.com.ar/promos-bancarias/carrefour
-Carrefour,Mercado Pago,15,,20000,Jueves,30/11/2026,Solo sucursales. Excluye algunos rubros,https://www.convi.com.ar/promos-bancarias/carrefour
-Carrefour,Cuenta Digital Carrefour,15,,,Viernes,30/11/2026,No vale en Maxi. Excluye algunos rubros,https://carrefourbanco.com.ar/promociones-carrefour/
-Carrefour,Mercado Pago,10,,,Viernes,30/11/2026,Solo sucursales. Excluye algunos rubros,https://www.convi.ar/promos-bancarias/viernes
-Carrefour,Cuenta Digital Carrefour,10,,,"Sábado, Domingo",30/11/2026,Excluye algunos rubros,https://carrefourbanco.com.ar/promociones-carrefour/
-"Jumbo, Disco y Vea",CencoPay,25,15000,,Lunes,30/11/2026,Con crédito CencoPay Cuenta. Solo sucursales. Tope por mes,https://www.convi.com.ar/promos-bancarias/jumbo
-"Jumbo, Disco y Vea",Banco Hipotecario,25,15000,,Martes,30/11/2026,"Débito Visa BH por QR desde la app BH o MODO. Solo sucursales. Tope por mes (otra fuente dice $20.000)",https://www.convi.com.ar/promos-bancarias/jumbo
-"Jumbo, Disco y Vea",Naranja X,20,3000,,Martes,30/11/2026,"Plan Inicial (el básico), tope por semana. Hasta 30% (tope $12.000) con los planes pagos",https://www.convi.com.ar/promos-bancarias/jumbo
-"Jumbo, Disco y Vea",CencoPay,20,,,Miércoles,30/11/2026,Con tarjeta de crédito CencoPay. Ojo: otra fuente dice que es solo online y con exclusiones,https://www.convi.com.ar/promos-bancarias/jumbo
-Jumbo,MODO,20,25000,100000,"Martes, Jueves",30/11/2026,Online y sucursal. Pagás con QR desde MODO o la app de tu banco. Tope por banco y por mes,https://www.convi.com.ar/promos-bancarias/jumbo
-Jumbo,Naranja X,25,30000,,"Miércoles, Jueves, Viernes, Sábado, Domingo",29/11/2026,"Solo del 25 al 29/11, con crédito Naranja X (Plan Z). Reintegro en el resumen. Locales adheridos",https://www.cuidaelmango.com/promociones/jumbo
-Jumbo,Credicoop,20,6000,,Viernes,30/11/2026,Con Cabal Credicoop. Pagando con MODO desde Banca Credicoop suma 10% más (tope $3.000),https://www.cuidaelmango.com/promociones/jumbo
-Disco,MODO,20,25000,100000,"Viernes, Sábado",30/11/2026,Online y sucursal. Pagás con QR desde MODO o la app de tu banco. Tope por banco y por mes,https://www.convi.ar/promos-bancarias/disco
-Vea,MODO,20,25000,100000,Viernes,30/11/2026,Online y sucursal. Pagás con QR desde MODO o la app de tu banco. Tope por banco y por mes,https://www.convi.ar/promos-bancarias/viernes
-ChangoMás,MODO,20,25000,75000,Lunes,30/11/2026,Online y sucursal. No vale pagando por transferencia. Pagás con QR desde MODO o la app de tu banco. Tope por banco y por mes,https://calcularsueldo.com.ar/finanzas/16394/supermercados-banco-nacion-renueva-descuentos-en-tus-compras-de-noviembre-2026.html
-ChangoMás,Banco Hipotecario,25,10000,,Martes,30/11/2026,"Débito Visa BH por QR desde la app BH o MODO. Tope por mes; hasta $30.000 con paquete (Búho One, Sueldo, Jubilado)",https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,Banco Columbia,20,10000,,"Martes, Sábado",30/11/2026,Crédito Visa o Mastercard. Tope por semana,https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,Comafi,20,12000,,Martes,30/11/2026,Crédito Visa/Mastercard o débito Visa. Tope por semana ($15.000 con Único Black),https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,Naranja X,20,3000,,Martes,30/11/2026,"Plan Inicial (el básico), tope por semana. Hasta 30% (tope $12.000) con los planes pagos",https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,MasClub,15,,,"Miércoles, Jueves",30/11/2026,Socios MásClub (el club es gratis). Sucursal y online. No acumulable,https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,Banco Ciudad,35,20000,,Jueves,30/11/2026,Con la app Buepp. Solo sucursales. Confirmá el tope en la app,https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,Credicoop,30,9000,,Jueves,30/11/2026,Con Cabal Credicoop pagando con MODO. Tope por semana,https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,ICBC,20,10000,,Jueves,30/11/2026,Por QR desde la app ICBC o MODO. Tope por semana. 30% si cobrás el sueldo en ICBC,https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,Yoy,20,10000,,Jueves,30/11/2026,Crédito o débito Mastercard Yoy. Tope por semana,https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,Cuenta DNI,20,,,Jueves,30/11/2026,Desde la app por NFC o con saldo en cuenta. Sin mínimo,https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,Billetera virtual (cualquiera),20,,,Viernes,27/11/2026,Solo el viernes 27/11. Pagando con QR. No acumulable,https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,Credicoop,30,13500,,Sábado,28/11/2026,Solo el sábado 28/11. Con Cabal Credicoop pagando con MODO,https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,Banco Patagonia,20,10000,,Sábado,30/11/2026,Crédito Visa o Mastercard Plus. Tope por mes. Hasta 30% con paquete Singular,https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,ICBC,20,15000,,"Sábado, Domingo",30/11/2026,"Solo el último fin de semana del mes (28 y 29/11), crédito Visa o Mastercard en un pago",https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,Yoy,20,15000,,"Sábado, Domingo",29/11/2026,Solo el 28 y 29/11. Con crédito Mastercard Yoy,https://www.cuidaelmango.com/promociones/changomas
-ChangoMás,BBVA,20,20000,30000,Domingo,30/11/2026,Pagando por QR con MODO desde la app BBVA. Tope por mes,https://www.cuidaelmango.com/promociones/changomas
+Coto,Mercado Pago,20,,,Domingo,31/12/2026,Solo sucursales. Aplican exclusiones,https://www.convi.ar/promos-bancarias/domingo
+Coto,Supervielle,20,10000,,Domingo,31/12/2026,Solo sucursales. Tope por compra (25% y tope $15.000 con Identité),https://www.convi.ar/promos-bancarias/domingo
+Día,Cuenta DNI,20,,,"Lunes, Sábado",31/12/2026,"Con crédito Visa de Banco Provincia por NFC (celular). Los lunes, pagando con saldo de la app: 10%",https://calcularsueldo.com.ar/?p=16804
+Día,Banco Columbia,20,10000,,"Lunes, Viernes",31/03/2027,"Crédito Visa o Mastercard, solo sucursales. Tope por compra",https://calcularsueldo.com.ar/?p=16804
+Día,Banco Ciudad,15,,,"Lunes, Jueves",31/12/2026,Solo locales de la Ciudad de Buenos Aires,https://calcularsueldo.com.ar/?p=16804
+Día,Banco del Sol,25,10000,,Martes,31/12/2026,"Con débito Banco del Sol, registrándote en la app. Tope por mes",https://calcularsueldo.com.ar/?p=16804
+Día,Naranja X,20,3000,,Martes,31/12/2026,"Plan Inicial (el básico), tope por semana. Hasta 30% (tope $12.000) con los planes pagos",https://calcularsueldo.com.ar/?p=16804
+Día,Credicoop,25,15000,,Miércoles,31/12/2026,"Con tarjetas Cabal Credicoop, desde la app o con MODO. Tope por semana",https://calcularsueldo.com.ar/?p=16804
+Día,Mercado Pago,10,,20000,Miércoles,31/12/2026,Pagando con dinero en cuenta,https://calcularsueldo.com.ar/?p=16804
+Día,Personal Pay,15,,20000,Jueves,31/12/2026,Con la prepaga Visa de Personal Pay (QR o NFC),https://calcularsueldo.com.ar/?p=16804
+Día,MODO,20,20000,35000,"Viernes, Sábado",31/12/2026,"Online y sucursal. Pagás con QR desde MODO o la app de tu banco. Tope por banco y por mes",https://calcularsueldo.com.ar/?p=16804
+Carrefour,Tarjeta Carrefour,20,,,Martes,31/12/2026,"Crédito Tarjeta Carrefour. Excluye electro, carnicería y huevos",https://calcularsueldo.com.ar/?p=16800
+Carrefour,Cuenta DNI,10,,20000,Miércoles,31/12/2026,"Pagando con saldo de la app. Excluye algunos rubros",https://calcularsueldo.com.ar/?p=16800
+Carrefour,Banco Patagonia,15,10000,,Miércoles,31/12/2026,"Débito o crédito Visa, Mastercard o Amex. Tope por mes y por cuenta. 20% con Plus y 30% con Singular",https://calcularsueldo.com.ar/?p=16800
+Carrefour,Mercado Pago,15,,20000,Jueves,31/12/2026,Solo sucursales. Excluye algunos rubros,https://www.convi.ar/promos-bancarias/jueves
+Carrefour,Cuenta Digital Carrefour,15,,,Viernes,31/12/2026,Excluye algunos rubros,https://calcularsueldo.com.ar/?p=16800
+Carrefour,Cuenta Digital Carrefour,10,,,"Sábado, Domingo",31/12/2026,Excluye algunos rubros,https://calcularsueldo.com.ar/?p=16800
+"Jumbo, Disco y Vea",CencoPay,25,15000,,Lunes,31/12/2026,Con crédito CencoPay Cuenta. Solo sucursales. Tope por día,https://www.convi.ar/promos-bancarias/lunes
+"Jumbo, Disco y Vea",Naranja X,20,3000,,Martes,31/12/2026,"Plan Inicial (el básico), tope por semana. Hasta 30% (tope $12.000) con los planes pagos",https://www.convi.ar/promos-bancarias/martes
+"Jumbo, Disco y Vea",CencoPay,20,,,Miércoles,31/12/2026,Con tarjeta de crédito CencoPay,https://www.convi.ar/promos-bancarias/miercoles
+Jumbo,MODO,20,25000,100000,"Martes, Jueves",31/12/2026,Online y sucursal. Pagás con QR desde MODO o la app de tu banco. Tope por banco y por mes,https://www.convi.ar/promos-bancarias/martes
+Disco,MODO,20,25000,100000,"Viernes, Sábado",31/12/2026,Online y sucursal. Pagás con QR desde MODO o la app de tu banco. Tope por banco y por mes,https://www.convi.ar/promos-bancarias/viernes
+Vea,MODO,20,25000,100000,Viernes,31/12/2026,Pagás con QR desde MODO o la app de tu banco. Tope por banco y por mes,https://www.convi.ar/promos-bancarias/viernes
+ChangoMás,MODO,20,25000,75000,Lunes,31/12/2026,Online y sucursal. Pagás con QR desde MODO o la app de tu banco. Tope por banco y por mes,https://www.convi.ar/promos-bancarias/lunes
+ChangoMás,Banco Nación,10,7500,75000,Lunes,31/12/2026,Pagando con MODO desde BNA+. Tope por mes,https://www.convi.ar/promos-bancarias/lunes
+ChangoMás,Comafi,20,12000,,Martes,31/12/2026,Crédito Visa/Mastercard o débito Visa. Tope por semana,https://www.convi.ar/promos-bancarias/martes
+ChangoMás,Mercado Pago,15,,,Martes,31/12/2026,Online y sucursal. Excluye algunos productos,https://www.convi.ar/promos-bancarias/martes
+ChangoMás,Naranja X,20,3000,,Martes,31/12/2026,"Plan Inicial (el básico), tope por semana. Hasta 30% (tope $12.000) con los planes pagos",https://www.convi.ar/promos-bancarias/martes
+ChangoMás,Banco Columbia,20,10000,,"Martes, Sábado",31/12/2026,Crédito Visa o Mastercard. Tope por semana,https://www.convi.ar/promos-bancarias/sabado
+ChangoMás,Banco Nación,35,15000,,Miércoles,31/12/2026,"Crédito Visa o Mastercard BNA. Solo sucursales. Tope por semana. Excluye algunos productos",https://www.convi.ar/promos-bancarias/miercoles
+ChangoMás,MasClub,15,,,"Miércoles, Jueves",31/12/2026,Socios MásClub (el club es gratis). Sucursal y online,https://www.convi.ar/promos-bancarias/miercoles
+ChangoMás,Banco Ciudad,35,20000,,Jueves,31/12/2026,Crédito Mastercard con la app Buepp. Solo sucursales. Tope por mes,https://www.convi.ar/promos-bancarias/jueves
+ChangoMás,Credicoop,30,9000,,Jueves,31/12/2026,Cabal Credicoop crédito o débito. Tope por semana,https://www.convi.ar/promos-bancarias/jueves
+ChangoMás,ICBC,20,10000,,Jueves,31/12/2026,Crédito o débito ICBC. Tope por semana. 30% si cobrás el sueldo en ICBC,https://www.convi.ar/promos-bancarias/jueves
+ChangoMás,Yoy,20,10000,,Jueves,31/12/2026,Crédito o débito Mastercard Yoy. Tope por semana,https://www.convi.ar/promos-bancarias/jueves
+ChangoMás,Cuenta DNI,20,,,Jueves,31/12/2026,Con crédito Visa por NFC desde la app o con saldo en cuenta. Solo sucursales,https://calcularsueldo.com.ar/?p=16751
+ChangoMás,Banco Patagonia,15,10000,,Sábado,31/12/2026,Crédito Visa o Mastercard. Tope por mes. 20% con Plus y 30% con Singular,https://www.convi.ar/promos-bancarias/sabado
+ChangoMás,MODO,20,20000,30000,Domingo,31/12/2026,Solo sucursales. Pagás con QR desde MODO o la app de tu banco. Tope por banco y por mes,https://www.convi.ar/promos-bancarias/domingo
